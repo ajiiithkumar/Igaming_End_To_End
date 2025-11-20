@@ -1,0 +1,47 @@
+image: maven:3.8.6-jdk-11
+
+pipelines:
+  default:
+    - step:
+        name: Build and Test
+        caches:
+          - maven
+        script:
+          - echo "Starting Maven Build"
+          - mvn clean compile -DskipTests=true
+          - echo "Running Tests with Headless Chrome"
+          - Xvfb :99 & # Start virtual display
+          - export DISPLAY=:99 # Set display environment variable
+          - mvn test -Dwebdriver.chrome.driver=/usr/local/bin/chromedriver
+        artifacts:
+          - target/surefire-reports/*
+          - target/cucumber-reports/*
+          - target/*.html
+        after-script:
+          - echo "Sending Test Reports via Email"
+          - |
+            if [ -f target/surefire-reports/*.xml ]; then
+              # Assuming you have an email script to send the reports
+              ./send_email.sh target/surefire-reports/*.xml
+            fi
+
+    - step:
+        name: Generate Reports
+        caches:
+          - maven
+        script:
+          - echo "Generating Cucumber Reports"
+          - mvn verify -Dcucumber.options="--plugin html:target/cucumber-html-report"
+        artifacts:
+          - target/cucumber-html-report/*
+        after-script:
+          - echo "Sending Cucumber Reports via Email"
+          - |
+            if [ -f target/cucumber-html-report/index.html ]; then
+              ./send_email.sh target/cucumber-html-report/index.html
+            fi
+
+definitions:
+  caches:
+    maven: ~/.m2/repository
+

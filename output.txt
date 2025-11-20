@@ -1,0 +1,2 @@
+1 Scenarios (1 failed)
+17 Steps (1 failed, 6 skipped, 10 passed)

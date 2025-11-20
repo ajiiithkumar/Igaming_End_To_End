@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" parallel="classes" name="Suite">
+
+
+    <test thread-count="2" parallel="classes" name="Signup And Gameplay">
+        <classes>
+            <class name="runner.Tag1Test"/>
+<!--            <class name="runner.Tag2Test"/>-->
+        </classes>
+    </test>
+
+<!--    <test thread-count="2" parallel="classes" name="Login And Profile">-->
+<!--        <classes>-->
+<!--            <class name="runner.Tag4Test"/>-->
+<!--            <class name="runner.Tag6Test"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test thread-count="2" parallel="classes" name="Change Password and Footer">-->
+<!--        <classes>-->
+<!--            <class name="runner.Tag10Test"/>-->
+<!--            <class name="runner.Tag7Test"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test thread-count="2" parallel="classes" name="Forgot Password and History">-->
+<!--        <classes>-->
+<!--            <class name="runner.Tag5Test"/>-->
+<!--            <class name="runner.Tag9Test"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+</suite>

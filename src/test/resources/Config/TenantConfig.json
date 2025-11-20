@@ -1,0 +1,179 @@
+{
+  "StakeHeroes": {
+    "siteURL": "https://qaigamesite.magicpoker.com/",
+    "ValidEURUsername": {
+      "validUsername": "EURAutTest"
+    },
+    "ValidINRUsername": {
+      "validUsername": "INRAutTest"
+    },
+    "ValidUSDUsername": {
+      "validUsername": "IGREGUSD5"
+    },
+    "ValidPassword": {
+      "validPassword": "Test@123"
+    },
+    "InValidEURUsername": {
+      "inValidUsername": "EurEurEur"
+    },
+    "InValidINRUsername": {
+      "inValidUsername": "InrInrInr"
+    },
+    "InValidUSDUsername": {
+      "inValidUsername": "UsdUsdUsd"
+    },
+    "InValidPassword": {
+      "inValidPassword": "Test@12345"
+    },
+    "Type": {
+      "invalidUsernameLogVer": "invalidusernamecheck",
+      "invalidPasswordLogVer": "invalidpasswordcheck",
+      "invalidUserAndPasswordLogVer": "invaliduserandpasswordcheck",
+      "emptyPassVer": "emptypasswordcheck",
+      "emptyUserVer": "emptyusernamecheck",
+      "emptyUserAndPassVer": "emptyuserandpasscheck",
+      "minValueUsername": "minvalueusername",
+      "minValuePassword": "minvaluepassword",
+      "maxValueUsername": "maxvalueusername",
+      "maxValuePassword": "maxvaluepassword",
+      "exactSix": "exactsix",
+      "errorMessageNotDisplayed": "errormessagenotdisplayed",
+      "enterAValidUsername": "enteravalidusername",
+      "emptyVerify": "emptyverify",
+      "alphanumericVerify": "alphanumericverify",
+      "alphanumericVerifyPass": "alphanumericverifypass",
+      "numericVerifyPass": "numericverifypass",
+      "alphabetVerifyPass": "alphabetverifypass",
+      "specialcharVerifyPass": "specialcharverifypass",
+      "nospaceVerifyPass": "nospaceverifypass",
+      "emojiVerifyPass": "emojiverifypass",
+      "tamilVerifyPass": "tamilverifypass",
+      "blockVerify": "blockverify",
+      "validPassVerify": "validpassverify"
+    },
+    "MinUsernameValue": {
+      "minUsernameValue": "Alph1"
+    },
+    "MinPassValue": {
+      "minPassValue": "123Pk"
+    },
+    "MaxUsernameValue": {
+      "maxUsernameValue": "AlphA12345AlphA1234Alpha12345"
+    },
+    "MaxPassValue": {
+      "maxPassValue": "AlphA12345AlphA12345Alpha"
+    },
+    "ExactSix": {
+      "exactSix": "ALZPU1"
+    },
+    "Alphanumeric": {
+      "alphaNumeric": "ALZPU180U"
+    },
+    "Alphabets": {
+      "alphabets": "ALZPUZ"
+    },
+    "Numeric": {
+      "numeric": "123456"
+    },
+    "SpecialChar": {
+      "specialChar": "@#$%^&__-"
+    },
+    "BlankSpace": {
+      "blankSpace": "      "
+    },
+    "Emojies": {
+      "emojies": "\u263A\u2764\u2600\u2601\u263A\u2764\u2600\u2601"
+    },
+    "OtherLang": {
+      "otherLang": "சுதர்சன்உ"
+    },
+    "CombinationOfAll": {
+      "combiOfAll": "Sut123_@\u263A சுதர்U1"
+    },
+    "SmallEURUsername": {
+      "smallUsername": "eurauttest"
+    },
+    "SmallINRUsername": {
+      "smallUsername": "inrauttest"
+    },
+    "SmallUSDUsername": {
+      "smallUsername": "igregusd5"
+    },
+    "UpperEURUsername": {
+      "upperUsername": "EURAUTTEST"
+    },
+    "UpperINRUsername": {
+      "upperUsername": "INRAUTTEST"
+    },
+    "UpperUSDUsername": {
+      "upperUsername": "IGREGUSD5"
+    },
+    "SignUpEURUsername": {
+      "signUpusername": "IGREGEUR1"
+    },
+    "SignUpUSDUsername": {
+      "signUpusername": "IGREGUSD1"
+    },
+    "SignUpINRUsername": {
+      "signUpusername": "IGREGINR1"
+    },
+    "BlockedUsername": {
+      "blockedUsername": "USDAutTest"
+    },
+    "SignupINRMobile": {
+      "signupInrMobile": "9600338848"
+    },
+    "DropdownCountry": {
+      "dropDownCountry": "India"
+    },
+    "SignupINREmail": {
+      "signUpINREmail": "testersutharson@gmail.com"
+    },
+    "EURCountryCode": {
+      "countryCode": "+47"
+    },
+    "INRCountryCode": {
+      "countryCode": "+91"
+    },
+    "USDCountryCode": {
+      "countryCode": "+47"
+    },
+    "ForgotPasswordEmail": {
+      "forgotPasswordEmail": "testersutharson@gmail.com"
+    },
+    "INRCountry": {
+      "country": "India"
+    },
+    "EURCountry": {
+      "country": "Portugal"
+    },
+    "USDCountry": {
+      "country": "India"
+    },
+    "EURState": {
+      "state": "Madeira"
+    },
+    "USDState": {
+      "state": "Tamil Nadu"
+    },
+    "INRState": {
+      "state": "Tamil Nadu"
+    },
+    "EURCurrency":{
+      "currency": "EUR €"
+    },
+    "INRCurrency":{
+      "currency": "INR ₹"
+    },
+    "USDCurrency":{
+      "currency": "USD $"
+    }
+
+  },
+  "PokerBet": {
+    "siteURL": "https://pokerbets.co.za"
+  },
+  "Google": {
+    "siteURL": "https://www.google.co.in/"
+  }
+}

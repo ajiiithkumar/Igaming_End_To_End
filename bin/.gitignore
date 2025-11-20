@@ -1,0 +1,49 @@
+# ignore ALL .png files
+*.png
+
+# ignore ALL .log files
+*.log
+
+# ignore ALL .classpath files
+*.classpath
+
+# ignore ALL .csv files
+*.csv
+
+# ignore ALL .html files
+*.html
+
+# ignore ALL .project files
+.project
+
+# ignore ALL files in ANY directory named target
+target/
+
+# ignore ALL files in ANY directory named target
+BB_WL_SMOKE_TEST_PROD/
+
+# ignore ALL files in ANY directory named target
+FREEBET_END_TO_END_QA/
+
+# ignore ALL files in ANY directory named target
+Locust project/
+
+# ignore ALL files in ANY directory named idea
+.idea/
+
+# ignore ALL files in ANY directory named apt_generated_tests
+.apt_generated_tests/
+
+# ignore ALL files in ANY directory named vs
+.vs/
+
+# ignore ALL files in ANY directory named settings
+.settings/
+
+# ignore ALL files in ANY directory named screenshots
+screenshots/
+
+# ignore ALL files in ANY directory named apt_generated
+.apt_generated/
+
+#Hi Hi

@@ -1,0 +1,35 @@
+# Maven target folder
+target/
+
+# Logs
+*.log
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.jar
+*.war
+
+# Reports
+test-output/
+surefire-reports/
+cucumber-reports/
+
+# Credentials / Tokens
+tokens/
+*.key
+*.pem
+
+# Temporary files
+*.tmp
+*.zip
